@@ -5,24 +5,20 @@ An offline, privacy-first Retrieval-Augmented Generation (RAG) tool designed for
 ---
 
 ## 📌 Architecture Overview
-[Unity C# Scripts (.cs)]
-│
-▼
-[AST / Code Chunker (RecursiveCharacterTextSplitter)]
-│
-▼
-[HuggingFace Embeddings (all-MiniLM-L6-v2)]
-│
-▼
-[ChromaDB Vector Store (Local Persistence)]
-│
-▼
-[Query Pipeline] ───► [Relevant Snippets Retrieval] ───► [Local LLM (Phi-3 / Ollama)]
-│
-▼
-[Streamlit Interactive UI]
 
----
+```mermaid
+graph TD
+    A[Unity C# Scripts .cs] --> B[Code Chunker <br/>RecursiveCharacterTextSplitter]
+    B --> C[HuggingFace Embeddings <br/>all-MiniLM-L6-v2]
+    C --> D[(ChromaDB Vector Store <br/>Local Persistence)]
+    
+    subgraph Query Pipeline
+        E[User Query via Streamlit UI] --> F[Context Retrieval]
+        D -.->|Semantic Search| F
+        F --> G[Local LLM <br/>Phi-3 via Ollama]
+        G --> H[Actionable Audit & Refactoring Advice]
+    end
+```
 
 ## 🚀 Key Features
 
