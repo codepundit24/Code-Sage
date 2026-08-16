@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+__pycache__/
+
+# Local Vector Database & Cache (Isko push nahi karna chahiye)
+robot_arena_chroma_db/
+.chroma/
+
+# Streamlit Local Config
+.streamlit/
+*.log
+
+# OS / Editor Files
+.vscode/
+.DS_Store
