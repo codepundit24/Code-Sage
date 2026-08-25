@@ -13,3 +13,5 @@ robot_arena_chroma_db/
 # OS / Editor Files
 .vscode/
 .DS_Store
+
+AUDIT_REPORT.md

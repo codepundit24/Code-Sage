@@ -4,6 +4,21 @@ An offline, privacy-first Retrieval-Augmented Generation (RAG) tool designed for
 
 ---
 
+## 🖥️ Interactive Architecture Advisor
+
+Developers can query specific combat scripts, evaluate component decoupling, and inspect retrieved vector context directly.
+
+![AI Advisor Interface](assets/advisor_ui.png)
+
+---
+
+## 📊 Automated Codebase Audit & GC Diagnostics
+
+Generates comprehensive static analysis reports highlighting Garbage Collection (GC) pressure in game loops, component coupling, and suggested C# refactorings.
+
+![Audit Report Sample](assets/audit_report.png)
+
+
 ## 📌 Architecture Overview
 
 ```mermaid
