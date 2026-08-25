@@ -1,4 +1,4 @@
-# 🤖 RobotArena AI Advisor: RAG-Powered Unity Codebase Intelligence
+# 🤖 Code Sage: RAG-Powered Unity Codebase Intelligence
 
 An offline, privacy-first Retrieval-Augmented Generation (RAG) tool designed for Unity C# codebases. It indexes scripts into a vector database, performs semantic code retrieval, and uses local LLMs to deliver architectural audits, Garbage Collection (GC) optimization recommendations, and decoupled refactoring suggestions.
 
